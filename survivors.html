@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#2a1745">
+  <title>Survivor stories | Her Voice</title>
+  <meta name="description" content="Read hopeful sample stories and share yours anonymously with Her Voice.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,600&family=Noto+Sans+Ethiopic:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    :root{--primary:#2a1745;--text-dark:#1e293b;--text-light:#475569;--accent:#5b3a8f;--accent-2:#0f766e;--gold:#e9b44c;--bg-body:#f8fafc;--bg-white:#fff;--bg-soft:#f1f5f9;--line:rgba(15,23,42,.08);--radius:10px;--font-body:'Outfit','Noto Sans Ethiopic',system-ui,sans-serif;--font-heading:'Playfair Display',Georgia,serif;--hero-a:#241238;--hero-b:#3b2064;--hero-c:#0b4a45;--transition:all .3s ease}
+    body.dark-mode{--primary:#111;--text-dark:#f8fafc;--text-light:#a1a1aa;--accent:#b69cf0;--accent-2:#4fd1c5;--bg-body:#111;--bg-white:#1a1a1a;--bg-soft:#1a1a1a;--line:rgba(255,255,255,.08);--hero-a:#0d0716;--hero-b:#1d1033;--hero-c:#062e2b}
+    *{box-sizing:border-box;scroll-behavior:smooth}body{margin:0;font-family:var(--font-body);color:var(--text-dark);background:var(--bg-body);line-height:1.6;overflow-x:hidden;transition:background-color .3s,color .3s}a{color:inherit;text-decoration:none}button{font:inherit;cursor:pointer;border:0;background:none;transition:var(--transition)}:focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:8px}.container{width:min(1120px,calc(100% - 3rem));margin-inline:auto}
+    .navbar{position:fixed;z-index:1000;inset:0 0 auto;padding:16px 0}.nav-container{display:flex;align-items:center;justify-content:space-between;gap:1rem;max-width:1280px;margin:auto;padding:8px 24px;position:relative;background:rgba(255,255,255,.72);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);border:1px solid rgba(255,255,255,.8);border-radius:var(--radius);box-shadow:inset 0 0 15px rgba(255,255,255,.7),0 4px 20px rgba(0,0,0,.08)}body.dark-mode .nav-container{background:rgba(26,26,26,.78);border-color:rgba(255,255,255,.06);box-shadow:0 4px 20px rgba(0,0,0,.5)}.logo{display:flex;align-items:center;gap:10px;font-family:var(--font-heading);font-size:24px;font-weight:700;color:var(--accent)}.logo svg{width:34px;height:34px}.nav-links{display:flex;gap:32px;list-style:none}.nav-links a{font-size:15px;font-weight:500}.nav-links a:hover{color:var(--accent)}.nav-actions{display:flex;gap:10px;align-items:center}.btn-nav{font-size:14px;font-weight:600;color:#fff;background:var(--primary);padding:10px 22px;border-radius:var(--radius)}body.dark-mode .btn-nav{background:var(--accent);color:#111}.btn-nav:hover{transform:translateY(-2px);filter:brightness(1.15)}.btn-exit{display:inline-flex;align-items:center;gap:6px;padding:10px 18px;border-radius:var(--radius);background:#b3261e;color:#fff;font-size:14px;font-weight:700}.btn-exit:hover{background:#8f1d17;transform:translateY(-2px)}.theme-toggle{display:grid;place-items:center;width:40px;height:40px;border-radius:50%;color:var(--text-dark);background:rgba(0,0,0,.05)}body.dark-mode .theme-toggle{background:rgba(255,255,255,.1)}.theme-toggle svg{width:20px;height:20px}.sun-icon{display:none}body.dark-mode .sun-icon{display:block}body.dark-mode .moon-icon{display:none}.mobile-menu-btn{display:none;flex-direction:column;justify-content:space-between;width:30px;height:21px}.mobile-menu-btn span{height:3px;width:100%;border-radius:3px;background:var(--text-dark)}.mobile-menu{position:absolute;top:calc(100% + 10px);left:0;width:100%;display:flex;flex-direction:column;gap:16px;padding:24px;border-radius:var(--radius);background:rgba(255,255,255,.96);box-shadow:0 10px 30px rgba(0,0,0,.12);opacity:0;visibility:hidden;transform:translateY(-10px);transition:var(--transition)}body.dark-mode .mobile-menu{background:rgba(26,26,26,.96)}.mobile-menu.active{opacity:1;visibility:visible;transform:none}.mobile-menu a.m{display:block;padding:8px 0;border-bottom:1px solid var(--line);font-size:16px}.mobile-menu .btn-nav,.mobile-menu .btn-exit{text-align:center;justify-content:center;padding:12px}
+    .stories-main{padding:132px 0 0}.stories-hero{position:relative;overflow:hidden;padding:clamp(3rem,7vw,5.5rem) 0;color:#fff;text-align:center;background:radial-gradient(55% 70% at 82% 25%,rgba(182,156,240,.32),transparent 70%),linear-gradient(120deg,var(--hero-a),var(--hero-b) 56%,var(--hero-c))}.stories-hero::after{position:absolute;inset:0;content:"";background:radial-gradient(40% 80% at 8% 100%,rgba(15,118,110,.5),transparent 70%);pointer-events:none}.stories-hero .container{position:relative;z-index:1}.eyebrow{margin-bottom:12px;color:#e9b44c;font-size:13px;font-weight:700;letter-spacing:2px;text-transform:uppercase}.stories-hero h1{font-family:var(--font-heading);font-size:clamp(42px,7vw,72px);line-height:1.08}.stories-hero p{max-width:650px;margin:18px auto 0;color:rgba(255,255,255,.88);font-size:18px}.encouragement{display:flex;min-height:88px;align-items:center;justify-content:center;margin:26px auto 0;padding:18px 24px;border:1px solid rgba(255,255,255,.3);border-radius:18px;background:rgba(255,255,255,.1);backdrop-filter:blur(14px);font-family:var(--font-heading);font-size:clamp(22px,3vw,30px);font-style:italic;transition:opacity .35s ease,transform .35s ease}.encouragement.changing{opacity:0;transform:translateY(8px)}
+    .stories-section{padding:72px 0}.section-heading{text-align:center;margin-bottom:34px}.section-heading .eyebrow{color:var(--accent)}body.dark-mode .section-heading .eyebrow{color:#c4b5fd}.section-heading h2{font-family:var(--font-heading);font-size:clamp(30px,4vw,42px);line-height:1.16}.section-heading p{margin:10px auto 0;max-width:640px;color:var(--text-light)}.story-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}.story-card,.share-card{border:1px solid var(--line);border-radius:20px;background:var(--bg-white);box-shadow:0 12px 32px rgba(31,41,51,.08)}.story-card{display:flex;min-height:260px;flex-direction:column;padding:24px}.sample-badge{align-self:flex-start;padding:5px 11px;border-radius:999px;background:rgba(91,58,143,.11);color:var(--accent);font-size:12px;font-weight:700;letter-spacing:.04em;text-transform:uppercase}.story-tag{margin:16px 0 6px;color:var(--accent-2);font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase}.story-card blockquote{margin:0 0 20px;font-family:var(--font-heading);font-size:19px;line-height:1.5}.support-button{display:flex;align-items:center;gap:8px;margin-top:auto;padding:10px 14px;border:1px solid var(--line);border-radius:12px;background:var(--bg-soft);color:var(--text-dark);font-weight:600}.support-button:hover{border-color:var(--accent);transform:translateY(-1px)}.tap-count{margin-left:auto;color:var(--text-light);font-size:13px;font-weight:500}
+    .share-section{padding:72px 0;background:var(--bg-soft)}.share-card{max-width:760px;margin:auto;padding:clamp(22px,5vw,42px)}.share-card h2{font-family:var(--font-heading);font-size:clamp(30px,4vw,40px);line-height:1.15}.share-intro{margin:10px 0 24px;color:var(--text-light)}.field{display:grid;gap:7px;margin:16px 0}.field label,.check-label{font-weight:600}.field small,.field .counter{color:var(--text-light);font-size:13px}.field input,.field textarea,.field select{width:100%;padding:12px 14px;border:1px solid var(--line);border-radius:12px;background:var(--bg-body);color:var(--text-dark);font:inherit}.field textarea{min-height:170px;resize:vertical}.field input:focus,.field textarea:focus,.field select:focus{border-color:var(--accent);outline:3px solid color-mix(in srgb,var(--accent) 22%,transparent)}.check-row{display:flex;align-items:flex-start;gap:10px;margin:20px 0}.check-row input{width:20px;height:20px;margin-top:3px;accent-color:var(--accent)}.check-label{font-size:14px;line-height:1.5}.share-button{display:inline-flex;min-height:50px;align-items:center;justify-content:center;gap:9px;padding:12px 22px;border-radius:12px;background:var(--primary);color:#fff;font-weight:700}.share-button:hover{background:var(--accent);transform:translateY(-1px)}body.dark-mode .share-button{background:var(--accent);color:#111}.form-status{min-height:26px;margin-top:14px;color:var(--accent-2);font-weight:600}.form-status.error{color:#b3261e}body.dark-mode .form-status.error{color:#ff9189}
+    .footer{padding:64px 0 24px;border-top:1px solid var(--line);background:var(--bg-white)}body.dark-mode .footer{background:#0a0a0a}.footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr 1.5fr;gap:32px;margin-bottom:40px}.footer-brand h3{margin-bottom:12px;font-family:var(--font-heading);font-size:27px}.footer-brand p,.footer-contact p{max-width:340px;color:var(--text-light);font-size:14px}.footer h4{margin-bottom:16px;font-size:14px;letter-spacing:.08em;text-transform:uppercase}.footer ul{list-style:none}.footer li{margin-bottom:9px}.footer li a{color:var(--text-light);font-size:14px}.footer li a:hover{color:var(--accent)}.emergency{padding:14px;border-left:4px solid #b3261e;border-radius:10px;background:rgba(179,38,30,.08);font-size:14px}.footer-bottom{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:20px;border-top:1px solid var(--line);color:var(--text-light);font-size:13px}.footer-bottom-links{display:flex;gap:20px}.fab-exit{position:fixed;z-index:1100;right:20px;bottom:20px;padding:12px 18px;border-radius:999px;background:#b3261e;color:#fff;font-weight:700;box-shadow:0 8px 22px rgba(0,0,0,.25)}
+    @media(max-width:900px){.story-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.footer-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+    @media(max-width:700px){.nav-links{display:none}.mobile-menu-btn{display:flex}.nav-container{padding:8px 14px}.stories-main{padding-top:112px}.stories-section,.share-section{padding:52px 0}.story-grid{grid-template-columns:1fr}.story-card{min-height:220px}.footer-bottom{align-items:flex-start;flex-direction:column}}
+    @media(max-width:480px){.container{width:calc(100% - 2rem)}.nav-actions{gap:6px}.btn-nav{padding:9px 12px}.btn-exit{padding:9px 11px;font-size:12px}.theme-toggle{width:36px;height:36px}.footer-grid{grid-template-columns:1fr}.stories-hero p{font-size:16px}.fab-exit{right:12px;bottom:12px;padding:10px 14px}}
+    @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
+  </style>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <nav class="navbar" aria-label="Main navigation"><div class="nav-container">
+    <a class="logo" href="index.html#top" aria-label="Her Voice home"><svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="12" fill="#6B3FA0"/><path d="M20 28C11 22 10 16 13 12.5C16 9.5 19.5 11 20 14C20.5 11 24 9.5 27 12.5C30 16 29 22 20 28z" fill="#FFE9B8"/></svg><span>Her Voice</span></a>
+    <ul class="nav-links"><li><a href="index.html#about">About</a></li><li><a href="index.html#help">How we help</a></li><li><a href="index.html#words">Words for you</a></li><li><a href="index.html#safe">Your safety</a></li></ul>
+    <div class="nav-actions"><a class="btn-nav" href="index.html#help">Get help</a><a class="btn-exit quick-exit" href="https://www.google.com" rel="noopener noreferrer">Quick Exit &#10005;</a><button class="theme-toggle" id="theme-toggle" aria-label="Toggle dark mode"><svg class="moon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg><svg class="sun-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg></button><button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button></div>
+    <div class="mobile-menu" id="mobile-menu"><a class="m" href="index.html#about">About</a><a class="m" href="index.html#help">How we help</a><a class="m" href="index.html#words">Words for you</a><a class="m" href="index.html#safe">Your safety</a><a class="btn-nav" href="index.html#help">Get help</a><a class="btn-exit quick-exit" href="https://www.google.com" rel="noopener noreferrer">Quick Exit &#10005;</a></div>
+  </div></nav>
+
+  <main id="main" class="stories-main">
+    <section class="stories-hero" id="top"><div class="container"><p class="eyebrow">Her Voice · Survivor stories</p><h1>You are not alone</h1><p>Each person’s path is their own. Take what helps, leave what does not, and remember that you deserve care and respect.</p><div class="encouragement" id="encouragement" role="status" aria-live="polite">It was never your fault</div></div></section>
+
+    <section class="stories-section" aria-labelledby="stories-heading"><div class="container"><div class="section-heading"><p class="eyebrow">Stories of hope</p><h2 id="stories-heading">Small steps. Strong voices.</h2><p>These sample stories are hopeful examples. Everyone’s experience is different, and there is no one right way to heal.</p></div><div class="story-grid" id="story-grid"></div></div></section>
+
+    <section class="share-section" aria-labelledby="share-heading"><div class="container"><form class="share-card" id="story-form"><p class="eyebrow">Your voice, your choice</p><h2 id="share-heading">Share your story</h2><p class="share-intro">Sharing is optional. You decide what feels safe to say. Stories are saved on this device and will appear only after review.</p>
+      <div class="field"><label for="nickname">Nickname <span>(optional)</span></label><input id="nickname" name="nickname" maxlength="40" autocomplete="off" placeholder="A name you choose"><small>You can leave this blank.</small></div>
+      <div class="field"><label for="story">Your story</label><textarea id="story" name="story" maxlength="1000" required placeholder="Share only what you want to share."></textarea><div class="counter" id="story-counter" aria-live="polite">0 / 1000 characters</div></div>
+      <div class="field"><label for="story-tag">Tag <span>(optional)</span></label><select id="story-tag" name="tag"><option value="">Choose a tag</option><option>Finding support</option><option>Healing</option><option>Hope</option><option>My own pace</option></select></div>
+      <div class="check-row"><input id="no-identifying-details" name="no-identifying-details" type="checkbox" required><label class="check-label" for="no-identifying-details">I won't include names or identifying details</label></div>
+      <button class="share-button" type="submit">Share anonymously <span aria-hidden="true">&#10084;</span></button><p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+    </form></div></section>
+  </main>
+
+  <footer class="footer"><div class="container"><div class="footer-grid"><div class="footer-brand"><h3>Her Voice</h3><p>A private, warm place for survivors in Ethiopia to find help, learn their rights and be heard. English and &#4768;&#4635;&#4653;&#4763;.</p></div><div><h4>Explore</h4><ul><li><a href="index.html#about">About</a></li><li><a href="index.html#help">How we help</a></li><li><a href="index.html#words">Words for you</a></li><li><a href="index.html#safe">Your safety</a></li></ul></div><div><h4>Support</h4><ul><li><a href="index.html#help">Get help now</a></li><li><a href="index.html#help">Find a service</a></li><li><a href="survivors.html">Survivor stories</a></li></ul></div><div class="footer-contact"><h4>If you are in danger</h4><div class="emergency"><b>Contact your local emergency services or go to the nearest safe place.</b> This website is a support tool. It cannot call the police or send help for you.</div></div></div><div class="footer-bottom"><p>&copy; 2026 Her Voice. Made with care for survivors in Ethiopia.</p><div class="footer-bottom-links"><a href="index.html#safe">Privacy &amp; safety</a><a href="#top">Back to top</a></div></div></div></footer>
+  <a class="fab-exit quick-exit" href="https://www.google.com" rel="noopener noreferrer">Quick Exit &#10005;</a>
+
+  <script>
+    (function(){
+      var body=document.body,themeButton=document.getElementById('theme-toggle'),saved=null;
+      try{saved=localStorage.getItem('theme')}catch(e){}
+      var prefersDark=window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches;
+      if(saved==='dark'||(!saved&&prefersDark))body.classList.add('dark-mode');
+      themeButton.addEventListener('click',function(){body.classList.toggle('dark-mode');try{localStorage.setItem('theme',body.classList.contains('dark-mode')?'dark':'light')}catch(e){}});
+      var menuButton=document.getElementById('mobile-menu-btn'),menu=document.getElementById('mobile-menu');
+      function setMenu(open){menuButton.classList.toggle('active',open);menu.classList.toggle('active',open);menuButton.setAttribute('aria-expanded',String(open))}
+      menuButton.addEventListener('click',function(){setMenu(!menu.classList.contains('active'))});
+      menu.querySelectorAll('a.m,.btn-nav').forEach(function(link){link.addEventListener('click',function(){setMenu(false)})});
+      function leave(){window.location.replace('https://www.google.com')}
+      document.querySelectorAll('.quick-exit').forEach(function(link){link.addEventListener('click',function(event){event.preventDefault();leave()})});
+      var escapeCount=0,escapeTimer;
+      document.addEventListener('keydown',function(event){if(event.key!=='Escape')return;escapeCount++;clearTimeout(escapeTimer);escapeTimer=setTimeout(function(){escapeCount=0},900);if(escapeCount>=3)leave()});
+    })();
+
+    (function(){
+      var messages=['It was never your fault','You are brave','Healing takes time'];
+      var banner=document.getElementById('encouragement'),messageIndex=0;
+      window.setInterval(function(){banner.classList.add('changing');window.setTimeout(function(){messageIndex=(messageIndex+1)%messages.length;banner.textContent=messages[messageIndex];banner.classList.remove('changing')},350)},3800);
+    })();
+
+    (function(){
+      var stories=[
+        {tag:'Finding support',text:'I learned that asking for support can happen one small step at a time. I chose the pace that felt right for me.'},
+        {tag:'Respect',text:'A kind listener helped me remember that I deserve respect, care, and safety.'},
+        {tag:'Healing',text:'Healing did not happen all at once. Each day, I found one small thing that helped me feel stronger.'},
+        {tag:'Community',text:'I found support in my community and learned I did not have to face everything alone.'},
+        {tag:'My own pace',text:'I shared only what I wanted to share. Being listened to without blame mattered to me.'},
+        {tag:'Hope',text:'I took time to make choices for myself. My future still belongs to me.'}
+      ];
+      var grid=document.getElementById('story-grid');
+      stories.forEach(function(story,index){
+        var card=document.createElement('article');card.className='story-card';
+        var badge=document.createElement('span');badge.className='sample-badge';badge.textContent='Sample story';
+        var tag=document.createElement('p');tag.className='story-tag';tag.textContent=story.tag;
+        var quote=document.createElement('blockquote');quote.textContent=story.text;
+        var button=document.createElement('button');button.className='support-button';button.type='button';button.setAttribute('aria-label','You are not alone. Tap to show support.');
+        var label=document.createElement('span');label.textContent='💜 You are not alone';
+        var count=document.createElement('span');count.className='tap-count';count.textContent='0';count.setAttribute('aria-live','polite');
+        button.append(label,count);var taps=0;button.addEventListener('click',function(){taps++;count.textContent=String(taps);button.setAttribute('aria-label','You are not alone. '+taps+' support taps.')});
+        card.append(badge,tag,quote,button);grid.appendChild(card);
+      });
+      var form=document.getElementById('story-form'),storyInput=document.getElementById('story'),counter=document.getElementById('story-counter'),status=document.getElementById('form-status');
+      storyInput.addEventListener('input',function(){counter.textContent=storyInput.value.length+' / 1000 characters'});
+      form.addEventListener('submit',function(event){
+        event.preventDefault();status.classList.remove('error');
+        var formData=new FormData(form),submission={nickname:String(formData.get('nickname')||'').trim(),story:String(formData.get('story')||'').trim(),tag:String(formData.get('tag')||''),createdAt:new Date().toISOString(),status:'pending-review'};
+        if(!submission.story){storyInput.focus();return}
+        try{var savedStories=JSON.parse(localStorage.getItem('herVoicePendingStories')||'[]');if(!Array.isArray(savedStories))savedStories=[];savedStories.push(submission);localStorage.setItem('herVoicePendingStories',JSON.stringify(savedStories));form.reset();counter.textContent='0 / 1000 characters';status.textContent='Thank you for sharing. Your story will appear after review.'}
+        catch(error){status.classList.add('error');status.textContent='This browser could not save your story on this device. Please try again.'}
+      });
+    })();
+  </script>
+</body>
+</html>
