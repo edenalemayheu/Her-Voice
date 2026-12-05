@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-labelledby="t d">
+  <title id="t">Her Voice logo</title>
+  <desc id="d">Three stylized Black women standing together, with a speech bubble holding a heart.</desc>
+  <defs>
+    <linearGradient id="ring" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#6B3FA0"/><stop offset="1" stop-color="#0F766E"/>
+    </linearGradient>
+    <radialGradient id="bg" cx="50%" cy="38%" r="75%">
+      <stop offset="0" stop-color="#FFF9F1"/><stop offset="1" stop-color="#F6E3D3"/>
+    </radialGradient>
+    <clipPath id="clip"><circle cx="256" cy="256" r="232"/></clipPath>
+  </defs>
+  <circle cx="256" cy="256" r="244" fill="url(#ring)"/>
+  <circle cx="256" cy="256" r="232" fill="url(#bg)"/>
+  <g clip-path="url(#clip)">
+    <!-- soft sun glow -->
+    <circle cx="256" cy="250" r="190" fill="#E9B44C" opacity="0.14"/>
+
+    <!-- LEFT woman: head wrap -->
+    <g transform="translate(-34 14)">
+      <path d="M92 520 C92 410 126 372 168 366 C210 372 244 410 244 520 Z" fill="#0F766E"/>
+      <rect x="155" y="326" width="26" height="50" rx="12" fill="#7B4B2F"/>
+      <ellipse cx="168" cy="296" rx="38" ry="47" fill="#7B4B2F"/>
+      <path d="M126 292 C120 232 168 206 206 232 C222 246 214 276 210 292 C192 270 144 270 126 292 Z" fill="#E07A5F"/>
+      <ellipse cx="170" cy="222" rx="38" ry="28" fill="#E07A5F"/>
+      <path d="M134 246 C158 232 186 232 208 250" stroke="#E9B44C" stroke-width="5" fill="none" stroke-linecap="round"/>
+      <path d="M142 262 C160 252 184 252 202 266" stroke="#E9B44C" stroke-width="4" fill="none" stroke-linecap="round"/>
+      <path d="M152 297 q8 7 16 0" stroke="#2A1810" stroke-width="3" fill="none" stroke-linecap="round"/>
+      <path d="M176 297 q8 7 16 0" stroke="#2A1810" stroke-width="3" fill="none" stroke-linecap="round"/>
+      <path d="M160 324 q10 8 20 0 q-10 3 -20 0Z" fill="#8E3B46"/>
+      <circle cx="130" cy="312" r="6" fill="#E9B44C"/>
+    </g>
+
+    <!-- RIGHT woman: hair puffs -->
+    <g transform="translate(34 14)">
+      <path d="M268 520 C268 410 302 372 346 366 C390 372 424 410 424 520 Z" fill="#6B3FA0"/>
+      <rect x="333" y="326" width="26" height="50" rx="12" fill="#5A3825"/>
+      <circle cx="314" cy="244" r="30" fill="#1B1210"/>
+      <circle cx="378" cy="244" r="30" fill="#1B1210"/>
+      <ellipse cx="346" cy="296" rx="38" ry="47" fill="#5A3825"/>
+      <path d="M306 292 C300 238 392 238 386 292 C372 262 320 262 306 292 Z" fill="#1B1210"/>
+      <path d="M334 297 q8 7 16 0" stroke="#1E0F08" stroke-width="3" fill="none" stroke-linecap="round"/>
+      <path d="M356 297 q8 7 16 0" stroke="#1E0F08" stroke-width="3" fill="none" stroke-linecap="round"/>
+      <path d="M338 324 q10 8 20 0 q-10 3 -20 0Z" fill="#8E3B46"/>
+      <path d="M322 372 C334 392 358 392 370 372" stroke="#E9B44C" stroke-width="4" fill="none" stroke-linecap="round"/>
+      <circle cx="384" cy="312" r="6" fill="#E9B44C"/>
+    </g>
+
+    <!-- CENTER woman: natural afro -->
+    <g>
+      <path d="M150 530 C150 420 196 380 256 372 C316 380 362 420 362 530 Z" fill="#E9B44C"/>
+      <path d="M222 380 L256 424 L290 380" fill="#5A3825"/>
+      <rect x="241" y="330" width="30" height="56" rx="14" fill="#6B4028"/>
+      <!-- afro cloud -->
+      <circle cx="256" cy="232" r="86" fill="#1B1210"/>
+      <circle cx="198" cy="264" r="30" fill="#1B1210"/>
+      <circle cx="314" cy="264" r="30" fill="#1B1210"/>
+      <circle cx="204" cy="196" r="34" fill="#1B1210"/>
+      <circle cx="308" cy="196" r="34" fill="#1B1210"/>
+      <circle cx="256" cy="156" r="34" fill="#1B1210"/>
+      <ellipse cx="256" cy="288" rx="46" ry="56" fill="#6B4028"/>
+      <path d="M210 262 C216 222 296 222 302 262 C286 240 226 240 210 262 Z" fill="#1B1210"/>
+      <path d="M233 288 q9 8 18 0" stroke="#1E0F08" stroke-width="3.2" fill="none" stroke-linecap="round"/>
+      <path d="M261 288 q9 8 18 0" stroke="#1E0F08" stroke-width="3.2" fill="none" stroke-linecap="round"/>
+      <path d="M244 322 q12 10 24 0 q-12 4 -24 0Z" fill="#8E3B46"/>
+      <circle cx="208" cy="306" r="6.5" fill="#FFF3CF"/>
+      <circle cx="304" cy="306" r="6.5" fill="#FFF3CF"/>
+    </g>
+
+    <!-- speech bubble with heart -->
+    <g transform="translate(40 20) scale(0.85)">
+      <path d="M352 82 h66 a22 22 0 0 1 22 22 v28 a22 22 0 0 1 -22 22 h-34 l-22 22 v-22 h-10 a22 22 0 0 1 -22 -22 v-28 a22 22 0 0 1 22 -22Z" fill="#6B3FA0"/>
+      <path d="M385 133 C366 120 360 108 366 99 C372 91 382 94 385 102 C388 94 398 91 404 99 C410 108 404 120 385 133Z" fill="#FFE9B8"/>
+    </g>
+    <!-- sparkles -->
+    <g fill="#E9B44C">
+      <path d="M98 150 l5 14 l14 5 l-14 5 l-5 14 l-5 -14 l-14 -5 l14 -5Z"/>
+      <path d="M136 98 l3 8 l8 3 l-8 3 l-3 8 l-3 -8 l-8 -3 l8 -3Z"/>
+      <circle cx="430" cy="210" r="5"/>
+      <circle cx="84" cy="236" r="4"/>
+    </g>
+  </g>
+</svg>

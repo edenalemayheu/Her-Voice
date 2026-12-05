@@ -1,1 +1,1 @@
-{"root":["./src/i18n.ts","./src/main.tsx","./src/api/index.test.ts","./src/api/index.ts","./src/app/app.tsx","./src/data/index.ts","./src/data/rightsarticles.ts","./src/lib/safety.test.ts","./src/lib/safety.ts","./src/types/index.ts"],"version":"5.9.3"}
+{"root":["./src/i18n.ts","./src/main.tsx","./src/api/index.test.ts","./src/api/index.ts","./src/app/app.tsx","./src/app/landingpage.tsx","./src/data/index.ts","./src/data/rightsarticles.ts","./src/lib/safety.test.ts","./src/lib/safety.ts","./src/types/index.ts"],"version":"5.9.3"}
